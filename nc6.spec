@@ -1,7 +1,7 @@
 Summary: 	Reads and writes data across network connections using TCP or UDP
 Name: 		nc6
 Version: 	1.0
-Release: 	7
+Release: 	8
 URL:		https://deepspace6.net/projects/netcat6.html
 Source0:	ftp://ftp.deepspace6.net/pub/ds6/sources/nc6/%{name}-%{version}.tar.bz2
 License: 	GPL
